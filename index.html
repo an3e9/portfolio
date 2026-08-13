@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mohammed Aneeq — AI &amp; DS Student / Full Stack Developer</title>
+<meta name="description" content="Portfolio of Mohammed Aneeq — AI &amp; Data Science student at KL University and full stack developer building React, Node, and Python applications end to end." />
+<meta name="author" content="Mohammed Aneeq" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mohammed Aneeq — Full Stack Developer &amp; AI/DS Student" />
+<meta property="og:description" content="Full stack applications, data analysis and machine learning projects. React, Node.js, Flask, Python." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090b'/%3E%3Cg stroke='%2334e5a4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M11 8 L5.5 16 L11 24'/%3E%3Cpath d='M21 8 L26.5 16 L21 24'/%3E%3Cpath d='M13 22 L16 9 L19 22'/%3E%3Cpath d='M14.1 18 H17.9'/%3E%3C/g%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohammed Aneeq","jobTitle":"Full Stack Developer","email":"mailto:mohammedaneeqq@gmail.com","telephone":"+91-8121029139","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KL University, Hyderabad"},"knowsAbout":["React.js","Python","Node.js","Machine Learning","Data Structures and Algorithms"]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="brand" href="#hero" aria-label="Mohammed Aneeq — home">
+      <svg class="brand__mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" fill="none"
+           stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 8 L5.5 16 L11 24" /><path d="M21 8 L26.5 16 L21 24" />
+        <path d="M13 22 L16 9 L19 22" /><path d="M14.1 18 H17.9" />
+      </svg>
+      <span class="brand__text">aneeq<span class="brand__dot">.</span>dev</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Switch to light mode"></button>
+      <a class="btn btn--ghost btn--sm header__resume" href="assets/Mohammed-Aneeq-Resume.pdf" download>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Résumé
+      </a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <div class="hero__left">
+      <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span> Available for internships &amp; collaborations</p>
+
+      <h1 class="hero__title reveal" data-delay="1">
+        <span class="hero__line">Mohammed</span>
+        <span class="hero__line hero__line--accent">Aneeq</span>
+      </h1>
+
+      <p class="hero__role reveal" data-delay="2">
+        <span class="mono hero__prompt">&gt;</span>
+        <span id="typed" class="hero__typed"></span><span class="caret" aria-hidden="true"></span>
+      </p>
+
+      <p class="hero__lede reveal" data-delay="3">
+        AI &amp; Data Science undergraduate at KL University who ships complete products —
+        from database schema and REST APIs to a responsive interface. I like turning messy
+        data and half-formed ideas into things people can actually click.
+      </p>
+
+      <div class="hero__cta reveal" data-delay="4">
+        <a class="btn btn--primary" href="#projects">
+          View my work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="assets/Mohammed-Aneeq-Resume.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download résumé
+        </a>
+      </div>
+
+      <ul class="socials reveal" data-delay="5" role="list">
+        <li><a class="social" data-social="github" href="#" target="_blank" rel="noopener" aria-label="GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+          <span>GitHub</span></a></li>
+        <li><a class="social" data-social="linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.6v-5.6c0-1.3-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.6-.1.9v5.7H9.6s.1-9.3 0-10.2h3.6v1.5c.5-.8 1.4-1.8 3.3-1.8 2.3 0 4 1.5 4 4.8v5.7zM5.8 8.8h-.1c-1.2 0-2-.8-2-1.9 0-1.1.8-1.9 2-1.9s2 .8 2 1.9c0 1.1-.8 1.9-1.9 1.9zM4 20.4h3.8V10.2H4v10.2z"/></svg>
+          <span>LinkedIn</span></a></li>
+        <li><a class="social" href="mailto:mohammedaneeqq@gmail.com" aria-label="Email Mohammed Aneeq">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          <span>Email</span></a></li>
+      </ul>
+    </div>
+
+    <!-- terminal card -->
+    <div class="hero__right reveal" data-delay="3">
+      <div class="terminal" id="terminal">
+        <div class="terminal__bar">
+          <span class="tdot tdot--r"></span><span class="tdot tdot--y"></span><span class="tdot tdot--g"></span>
+          <span class="terminal__title mono">aneeq@portfolio — zsh</span>
+        </div>
+        <pre class="terminal__body mono"><code><span class="t-cmd"><span class="t-prompt">➜</span> whoami</span>
+<span class="t-out">Mohammed Aneeq — B.Tech AI &amp; DS, KL University</span>
+
+<span class="t-cmd"><span class="t-prompt">➜</span> cat stack.json</span>
+<span class="t-out">{
+  <span class="t-key">"frontend"</span>: [<span class="t-str">"React"</span>, <span class="t-str">"Vite"</span>, <span class="t-str">"Tailwind"</span>],
+  <span class="t-key">"backend"</span> : [<span class="t-str">"Node"</span>, <span class="t-str">"Express"</span>, <span class="t-str">"Flask"</span>],
+  <span class="t-key">"data"</span>    : [<span class="t-str">"Pandas"</span>, <span class="t-str">"scikit-learn"</span>],
+  <span class="t-key">"db"</span>      : [<span class="t-str">"MySQL"</span>, <span class="t-str">"MongoDB"</span>]
+}</span>
+
+<span class="t-cmd"><span class="t-prompt">➜</span> ls projects/ | wc -l</span>
+<span class="t-out">4</span>
+
+<span class="t-cmd"><span class="t-prompt">➜</span> <span class="t-blink">_</span></span></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack"></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 01 — about</p>
+      <h2 class="section__title">Building things end&#8209;to&#8209;end, on purpose</h2>
+    </header>
+
+    <div class="about">
+      <div class="about__body reveal" data-delay="1">
+        <p class="lead">
+          I'm an AI &amp; Data Science undergraduate who would rather ship than theorise. Most of what
+          I know came from building complete applications alone — deciding the schema, writing the API,
+          wiring authentication, then making the interface feel good on a phone.
+        </p>
+        <p>
+          That means I'm comfortable across the stack: React with Context API and React Router on the
+          front, Node/Express or Flask behind it, MySQL or MongoDB underneath. On the data side I work
+          in Python with Pandas, NumPy and scikit&#8209;learn — cleaning real datasets, engineering
+          features and building regression models that actually explain something.
+        </p>
+        <p>
+          I'm currently deepening my work in Data Structures &amp; Algorithms and machine learning
+          fundamentals, and I'm looking for internships or project collaborations where I can build
+          software that solves a real problem.
+        </p>
+
+        <div class="chips-block">
+          <h3 class="chips-block__title mono">Strengths</h3>
+          <ul class="chips" role="list">
+            <li class="chip">Problem Solving</li><li class="chip">Team Collaboration</li>
+            <li class="chip">Communication</li><li class="chip">Quick Learner</li>
+            <li class="chip">Analytical Thinking</li><li class="chip">Time Management</li>
+          </ul>
+        </div>
+        <div class="chips-block">
+          <h3 class="chips-block__title mono">Languages spoken</h3>
+          <ul class="chips" role="list">
+            <li class="chip">English</li><li class="chip">Telugu</li><li class="chip">Hindi</li>
+            <li class="chip">Arabic</li><li class="chip">Urdu</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="about__side reveal" data-delay="2">
+        <div class="stat-grid">
+          <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label">Projects shipped</span></div>
+          <div class="stat"><span class="stat__num" data-count="30" data-suffix="+">0</span><span class="stat__label">Technologies used</span></div>
+          <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__label">Languages spoken</span></div>
+          <div class="stat"><span class="stat__num" data-count="2029" data-raw="1">0</span><span class="stat__label">Graduating</span></div>
+        </div>
+        <div class="card card--quiet id-card">
+          <h3 class="id-card__title mono">// quick facts</h3>
+          <dl class="dl">
+            <dt>Role</dt><dd>AI &amp; DS Student · Full Stack Developer</dd>
+            <dt>Based in</dt><dd>Hyderabad, Telangana, India</dd>
+            <dt>Focus</dt><dd>React · Python · REST APIs · ML</dd>
+            <dt>Open to</dt><dd>Internships, freelance, open source</dd>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section section--alt" id="skills">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 02 — skills</p>
+      <h2 class="section__title">The toolkit</h2>
+      <p class="section__sub">Grouped by where it sits in the stack, not by how confident it sounds.</p>
+    </header>
+
+    <div class="skills-grid" id="skillsGrid"></div>
+
+    <div class="core reveal">
+      <h3 class="core__title mono">// core computer science</h3>
+      <ul class="chips chips--lg" role="list">
+        <li class="chip">Data Structures &amp; Algorithms</li>
+        <li class="chip">Object&#8209;Oriented Programming</li>
+        <li class="chip">DBMS</li>
+        <li class="chip">Operating Systems</li>
+        <li class="chip">Computer Networks</li>
+        <li class="chip">Machine Learning Fundamentals</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 03 — projects</p>
+      <h2 class="section__title">Selected work</h2>
+      <p class="section__sub">Four builds that cover full stack product work, data science and algorithm visualisation.</p>
+    </header>
+
+    <div class="filters reveal" role="tablist" aria-label="Filter projects by category" id="filters"></div>
+    <div class="projects" id="projectGrid"></div>
+    <p class="filter-empty" id="filterEmpty" hidden>No projects in this category yet.</p>
+  </div>
+</section>
+
+<!-- ================= GITHUB ================= -->
+<section class="section section--alt" id="github">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 04 — github</p>
+      <h2 class="section__title">Live from GitHub</h2>
+      <p class="section__sub">Pulled straight from the GitHub REST API when the page loads — no manual updating.</p>
+    </header>
+    <div class="gh" id="ghRoot">
+      <div class="gh__profile card" id="ghProfile"></div>
+      <div class="gh__repos" id="ghRepos"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="section" id="education">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 05 — education</p>
+      <h2 class="section__title">Academic track</h2>
+    </header>
+
+    <ol class="timeline" role="list">
+      <li class="timeline__item reveal">
+        <span class="timeline__node" aria-hidden="true"></span>
+        <div class="card timeline__card">
+          <p class="timeline__when mono">2025 — 2029 (expected)</p>
+          <h3 class="timeline__title">Bachelor of Technology — Artificial Intelligence &amp; Data Science</h3>
+          <p class="timeline__where">KL University, Hyderabad</p>
+          <p class="timeline__desc">
+            Coursework across data structures &amp; algorithms, object&#8209;oriented programming, DBMS,
+            operating systems, computer networks and machine learning fundamentals — paired with
+            self&#8209;directed full stack project work outside the syllabus.
+          </p>
+          <ul class="chips" role="list">
+            <li class="chip">AI &amp; Data Science</li><li class="chip">B.Tech</li><li class="chip">Hyderabad</li>
+          </ul>
+        </div>
+      </li>
+      <li class="timeline__item reveal" data-delay="1">
+        <span class="timeline__node timeline__node--soft" aria-hidden="true"></span>
+        <div class="card timeline__card">
+          <p class="timeline__when mono">Ongoing</p>
+          <h3 class="timeline__title">Self&#8209;directed engineering practice</h3>
+          <p class="timeline__where">Independent study</p>
+          <p class="timeline__desc">
+            Continuous learning in React.js, Python, DSA and machine learning through building and
+            deploying full stack and data analysis projects end to end.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section class="section section--alt" id="certifications">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 06 — certifications</p>
+      <h2 class="section__title">Certifications &amp; achievements</h2>
+    </header>
+
+    <div class="certs">
+      <article class="card cert reveal">
+        <div class="cert__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.2 14.3 7 22l5-2.6L17 22l-1.2-7.7"/></svg>
+        </div>
+        <p class="cert__kicker mono">Certification</p>
+        <h3 class="cert__title">React.js Certification</h3>
+        <p class="cert__desc">
+          Component architecture, hooks, state management with Context API, client&#8209;side routing
+          with React Router, and building responsive production interfaces.
+        </p>
+        <ul class="chips" role="list"><li class="chip">React.js</li><li class="chip">Hooks</li><li class="chip">Routing</li></ul>
+      </article>
+
+      <article class="card cert reveal" data-delay="1">
+        <div class="cert__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 5-7 4 4"/><path d="M3 21h18"/></svg>
+        </div>
+        <p class="cert__kicker mono">Achievement</p>
+        <h3 class="cert__title">Multiple full stack &amp; data projects</h3>
+        <p class="cert__desc">
+          Designed, built and deployed four independent applications spanning React front ends,
+          Flask and Node back ends, and Python data analysis with regression modelling.
+        </p>
+        <ul class="chips" role="list"><li class="chip">Full Stack</li><li class="chip">Data Analysis</li></ul>
+      </article>
+
+      <article class="card cert reveal" data-delay="2">
+        <div class="cert__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5"/><circle cx="12" cy="15" r="3"/></svg>
+        </div>
+        <p class="cert__kicker mono">Achievement</p>
+        <h3 class="cert__title">Active learner — DSA &amp; ML</h3>
+        <p class="cert__desc">
+          Consistent practice in data structures, algorithms and machine learning fundamentals,
+          applied directly to project work rather than kept theoretical.
+        </p>
+        <ul class="chips" role="list"><li class="chip">DSA</li><li class="chip">Machine Learning</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="section__label mono">// 07 — contact</p>
+      <h2 class="section__title">Let's build something</h2>
+      <p class="section__sub">Open to internships, freelance work and interesting collaborations. I reply to everything.</p>
+    </header>
+
+    <div class="contact">
+      <div class="contact__info reveal">
+        <ul class="contact-list" role="list">
+          <li>
+            <span class="contact-list__icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+            <div><span class="contact-list__label mono">Email</span>
+              <a href="mailto:mohammedaneeqq@gmail.com">mohammedaneeqq@gmail.com</a></div>
+            <button class="copy-btn" data-copy="mohammedaneeqq@gmail.com" aria-label="Copy email address">Copy</button>
+          </li>
+          <li>
+            <span class="contact-list__icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><span class="contact-list__label mono">Phone</span>
+              <a href="tel:+918121029139">+91 81210 29139</a></div>
+            <button class="copy-btn" data-copy="+918121029139" aria-label="Copy phone number">Copy</button>
+          </li>
+          <li>
+            <span class="contact-list__icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><span class="contact-list__label mono">Location</span>
+              <span class="contact-list__val">Hyderabad, Telangana, India</span></div>
+          </li>
+        </ul>
+
+        <div class="contact__socials">
+          <a class="btn btn--ghost btn--sm" data-social="github" href="#" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+            GitHub</a>
+          <a class="btn btn--ghost btn--sm" data-social="linkedin" href="#" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.6v-5.6c0-1.3-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.6-.1.9v5.7H9.6s.1-9.3 0-10.2h3.6v1.5c.5-.8 1.4-1.8 3.3-1.8 2.3 0 4 1.5 4 4.8v5.7zM5.8 8.8h-.1c-1.2 0-2-.8-2-1.9 0-1.1.8-1.9 2-1.9s2 .8 2 1.9c0 1.1-.8 1.9-1.9 1.9zM4 20.4h3.8V10.2H4v10.2z"/></svg>
+            LinkedIn</a>
+          <a class="btn btn--ghost btn--sm" href="assets/Mohammed-Aneeq-Resume.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Résumé</a>
+        </div>
+
+        <div class="card avail">
+          <h3 class="avail__title mono"><span class="status-dot" aria-hidden="true"></span> currently open to</h3>
+          <ul class="avail__list" role="list">
+            <li>Software engineering &amp; full stack internships</li>
+            <li>Freelance React or Python builds</li>
+            <li>Open source and student hackathon teams</li>
+          </ul>
+          <p class="avail__note">Usually replies within a day. Based in Hyderabad (IST, UTC+5:30) and happy to work remotely.</p>
+        </div>
+      </div>
+
+      <form class="card contact__form reveal" data-delay="1" id="contactForm" novalidate>
+        <h3 class="form__title mono">// send a message</h3>
+        <div class="field">
+          <label for="cName">Name</label>
+          <input id="cName" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+          <p class="field__error" data-error-for="cName"></p>
+        </div>
+        <div class="field">
+          <label for="cEmail">Email</label>
+          <input id="cEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+          <p class="field__error" data-error-for="cEmail"></p>
+        </div>
+        <div class="field">
+          <label for="cSubject">Subject</label>
+          <input id="cSubject" name="subject" type="text" required placeholder="Internship opportunity" />
+          <p class="field__error" data-error-for="cSubject"></p>
+        </div>
+        <div class="field">
+          <label for="cMsg">Message</label>
+          <textarea id="cMsg" name="message" rows="5" required placeholder="Tell me a bit about what you're building…"></textarea>
+          <p class="field__error" data-error-for="cMsg"></p>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit" id="submitBtn">
+          <span class="btn__label">Send message</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form__note">Opens your email client with the message ready to send. Prefer to write directly? <a href="mailto:mohammedaneeqq@gmail.com">mohammedaneeqq@gmail.com</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <svg class="brand__mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 8 L5.5 16 L11 24" /><path d="M21 8 L26.5 16 L21 24" />
+        <path d="M13 22 L16 9 L19 22" /><path d="M14.1 18 H17.9" />
+      </svg>
+      <div>
+        <p class="footer__name">Mohammed Aneeq</p>
+        <p class="footer__meta mono">AI &amp; DS Student · Full Stack Developer · Hyderabad, IN</p>
+      </div>
+    </div>
+    <nav class="footer__nav" aria-label="Footer navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="footer__copy mono">© <span id="year"></span> Mohammed Aneeq — built from scratch with HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="main.js"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
